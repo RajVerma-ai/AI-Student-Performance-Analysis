@@ -132,21 +132,3 @@ The sentiment results help summarize student feedback.
 The main objective is to make student performance analysis more interactive and data-driven.
 
 By combining visualization, machine learning, and NLP, the system aims to help understand academic trends, identify potential performance issues, and support better academic decision-making.
-
-👨‍💻 Developer
-
-Raj Verma
-
-- 🎓 BCA – Data Science & Artificial Intelligence
-- 💻 Interested in Data Science, Machine Learning, and Data Analytics
-- 🐙 GitHub: "RajVerma-ai" (https://github.com/RajVerma-ai)
-
-⭐ Support
-
-If you find this project useful, consider giving the repository a ⭐ on GitHub.
-
----
-
-<p align="center">
-  <b>Built with ❤️ using Python, Machine Learning & Streamlit</b>
-</p>
